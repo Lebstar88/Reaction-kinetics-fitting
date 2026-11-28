@@ -1,0 +1,4 @@
+order,model,rss,rmse,aicc,delta_aicc
+first,First order,0.000836,0.003865,-603.188956,0.0
+second,Second order,0.067785,0.034791,-357.075468,246.113487
+zero,Zero order,0.159529,0.053373,-309.145622,294.043334
